@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0d3b4f;
+  --color-navy-dark: #0a2e3e;
+  --color-teal: #11576b;
+  --color-teal-light: #1b7b94;
+  --color-accent: #0f8ba8;
+  --color-row-alt: #eaf6f9;
+  --color-row-hover: #dcf0f5;
+  --color-surface: #ffffff;
+  --color-canvas: #f4f7f9;
+  --color-line: #d8e3e8;
+  --color-ink: #0f2b38;
+  --color-ink-soft: #5b7382;
+  --color-danger: #c0392b;
+  --color-success: #1f8a53;
+  --color-warning: #b9770e;
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-line);
+  }
+
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* The search box supplies its own clear button. */
+  input[type="search"]::-webkit-search-cancel-button,
+  input[type="search"]::-webkit-search-decoration {
+    -webkit-appearance: none;
+    appearance: none;
+  }
+
+  /* The admin tables are wide; keep scrollbars slim so they don't eat row height. */
+  .scroll-slim::-webkit-scrollbar {
+    height: 8px;
+    width: 8px;
+  }
+
+  .scroll-slim::-webkit-scrollbar-thumb {
+    background-color: #b7c9d2;
+    border-radius: 9999px;
+  }
+
+  .scroll-slim::-webkit-scrollbar-track {
+    background-color: transparent;
+  }
+}
+
+@layer utilities {
+  .focus-ring {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+}
