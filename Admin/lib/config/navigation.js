@@ -7,6 +7,6 @@ export const NAV_ITEMS = [
 ];
 
 export const BRAND = {
-  name: "ROYAL FITNESS",
+  name: "ROYAL FITNESS GYM",
   panelLabel: "Admin Panel",
 };
